@@ -1,0 +1,82 @@
+2026-06-23 20:20:47 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:22:58 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:23:03 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:23:33 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:25:30 [INFO] app.py (log_new_expense): Received API request with payload: wow, todays costco shopping was too much. i carried so many things home, but the worst part of it is i spend 1000 bucks!!!
+2026-06-23 20:25:30 [INFO] agent.py (extracter_node): Starting data extraction for input: 'wow, todays costco shopping wa...'
+2026-06-23 20:25:33 [INFO] _client.py (_send_single_request): HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-23 20:25:33 [INFO] agent.py (extracter_node): Extraction successful. Category parsed: Shopping
+2026-06-23 20:25:33 [INFO] agent.py (currency_converter): Converting base amount 1000.0 from USD to USD
+2026-06-23 20:25:33 [INFO] agent.py (data_appender_node): Attempting to save entry to file: ./expenses/06.2026.json
+2026-06-23 20:25:33 [INFO] agent.py (data_appender_node): ✅ Successfully appended entry: 'Costco shopping...' -> ./expenses/06.2026.json
+2026-06-23 20:25:58 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:40:10 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:41:52 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:43:46 [INFO] app.py (log_new_expense): Received API request with payload: just got gas for 50$ 
+2026-06-23 20:43:46 [INFO] agent.py (extracter_node): Starting data extraction for input: 'just got gas for 50$ ...'
+2026-06-23 20:43:48 [INFO] _client.py (_send_single_request): HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-23 20:43:48 [INFO] agent.py (extracter_node): Extraction successful. Category parsed: Transport
+2026-06-23 20:43:48 [INFO] agent.py (currency_converter): Converting base amount 50.0 from USD to USD
+2026-06-23 20:43:48 [INFO] agent.py (data_appender_node): Attempting to save entry to file: ./expenses/06.2026.json
+2026-06-23 20:43:48 [INFO] agent.py (data_appender_node): ✅ Successfully appended entry: 'Gas purchase...' -> ./expenses/06.2026.json
+2026-06-23 20:43:48 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:56:16 [INFO] app.py (get_monthly_expenses): API requesting data for: 05.2026.json
+2026-06-23 20:56:20 [INFO] app.py (get_monthly_expenses): API requesting data for: 07.2026.json
+2026-06-23 20:56:23 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:56:27 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:56:30 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 20:56:33 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2027.json
+2026-06-23 20:56:35 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2025.json
+2026-06-23 20:56:36 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:26:07 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:30:19 [INFO] app.py (log_new_expense): Received API request with payload: yesterday i was hanging out with my friend and we got hungry. he suggested a restaurant but wow it costed us a fortune. total 200 buck for 2 people? crazy
+2026-06-23 21:30:19 [INFO] agent.py (extracter_node): Starting data extraction for input: 'yesterday i was hanging out wi...'
+2026-06-23 21:30:22 [INFO] _client.py (_send_single_request): HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-23 21:30:22 [INFO] agent.py (extracter_node): Extraction successful. Category parsed: Dining
+2026-06-23 21:30:22 [INFO] agent.py (currency_converter): Converting base amount 200.0 from USD to USD
+2026-06-23 21:30:22 [INFO] agent.py (data_appender_node): Attempting to save entry to file: ./expenses/06.2026.json
+2026-06-23 21:30:22 [INFO] agent.py (data_appender_node): ✅ Successfully appended entry: 'Dinner at a restaura...' -> ./expenses/06.2026.json
+2026-06-23 21:30:22 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:30:58 [INFO] app.py (log_new_expense): Received API request with payload: subscription 
+2026-06-23 21:30:58 [INFO] agent.py (extracter_node): Starting data extraction for input: 'subscription ...'
+2026-06-23 21:31:00 [INFO] _client.py (_send_single_request): HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-23 21:31:00 [INFO] agent.py (extracter_node): Extraction successful. Category parsed: Bills
+2026-06-23 21:31:00 [ERROR] app.py (log_new_expense): API processing failure: 'NoneType' object has no attribute 'upper'
+Traceback (most recent call last):
+  File "/Users/taha/Desktop/projects/expense-tracker/app.py", line 41, in log_new_expense
+    final_state = expense_agent.invoke({
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/pregel/main.py", line 3884, in invoke
+    for chunk in self.stream(
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/pregel/main.py", line 2938, in stream
+    for _ in runner.tick(
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/pregel/_runner.py", line 207, in tick
+    run_with_retry(
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/pregel/_retry.py", line 617, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/_internal/_runnable.py", line 684, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/taha/miniconda3/lib/python3.11/site-packages/langgraph/_internal/_runnable.py", line 426, in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/taha/Desktop/projects/expense-tracker/agent.py", line 82, in currency_converter
+    currency = state.currency.upper()
+               ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'upper'
+During task with name 'currency_converter' and id '002fbfc3-6717-3e10-63f5-1e7e9adf5c5a'
+2026-06-23 21:31:00 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:32:02 [INFO] app.py (get_monthly_expenses): API requesting data for: 07.2026.json
+2026-06-23 21:32:05 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:32:24 [INFO] app.py (log_new_expense): Received API request with payload: hot chick bought an ice cream, it was 5 euros 
+2026-06-23 21:32:24 [INFO] agent.py (extracter_node): Starting data extraction for input: 'hot chick bought an ice cream,...'
+2026-06-23 21:32:26 [INFO] _client.py (_send_single_request): HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-23 21:32:26 [INFO] agent.py (extracter_node): Extraction successful. Category parsed: Dining
+2026-06-23 21:32:26 [INFO] agent.py (currency_converter): Converting base amount 5.0 from EUROS to USD
+2026-06-23 21:32:26 [INFO] agent.py (currency_converter): Conversion complete. Rate: 1.139009 -> USD Amount: 5.7
+2026-06-23 21:32:26 [INFO] agent.py (data_appender_node): Attempting to save entry to file: ./expenses/06.2026.json
+2026-06-23 21:32:26 [INFO] agent.py (data_appender_node): ✅ Successfully appended entry: 'ice cream...' -> ./expenses/06.2026.json
+2026-06-23 21:32:26 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json
+2026-06-23 21:36:00 [INFO] app.py (get_monthly_expenses): API requesting data for: 07.2026.json
+2026-06-23 21:36:18 [INFO] app.py (get_monthly_expenses): API requesting data for: 06.2026.json

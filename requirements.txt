@@ -1,0 +1,16 @@
+# AI & Agent Frameworks
+langgraph
+langchain-core
+langchain-openai
+
+# Core Backend Dependencies
+fastapi
+uvicorn
+pydantic
+requests
+
+# Frontend UI
+streamlit
+
+# Environment & Configuration Management
+python-dotenv
